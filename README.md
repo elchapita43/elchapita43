@@ -1,0 +1,1 @@
+<a href="https://elchapita43-observatory.ripeox256.chatgpt.site/"><img width="100%" src="https://elchapita43-observatory.ripeox256.chatgpt.site/profile.svg" alt="Tobi, 21, Argentina. AI &amp; Data Engineering Consultant at Deloitte. AI student at UP, building Flu Argentina. Former intern at Movistar. Open the live observatory."></a>
